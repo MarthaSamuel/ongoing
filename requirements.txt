@@ -1,0 +1,38 @@
+# Core dependencies
+keras>=3
+tensorflow>=2.15
+tf-keras==2.19
+keras-nlp
+keras-hub
+kagglehub
+
+# LangChain and RAG
+langchain
+langchain-core
+langchain-community
+langchain-google-vertexai
+chromadb
+sentence-transformers
+faiss-cpu
+pypdf
+PyMuPDF
+python-docx
+python-pptx
+unstructured
+
+# Transformers and LLMs
+transformers
+torch
+
+# Data processing
+datasets
+pandas
+numpy
+
+# UI
+gradio
+
+# Other utilities
+huggingface-hub
+peft
+textwrap3
